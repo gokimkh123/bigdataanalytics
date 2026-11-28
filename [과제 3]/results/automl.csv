@@ -1,0 +1,2 @@
+Model,Best Params,FLAML CV Acc,Train Acc,CV Acc,Test Acc,Precision,Recall,F1,ROC-AUC
+xgb_limitdepth,"{'n_estimators': 4, 'max_depth': 6, 'min_child_weight': 1.104, 'learning_rate': 0.5349, 'subsample': 1.0, 'colsample_bylevel': 0.7509, 'colsample_bytree': 0.9805, 'reg_alpha': 0.0012, 'reg_lambda': 1.9812}",0.8497389934009651,0.8904494382022472,0.8300994779868021,0.8156424581005587,0.78125,0.7246376811594203,0.7518796992481203,0.8399209486166008
