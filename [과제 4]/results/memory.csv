@@ -1,0 +1,5 @@
+Structure,Items,Memory (bytes),Memory (KB)
+set (Ground Truth),800000,73162542,71447.794921875
+"Bloom Filter (m=8000000, k=7)",800000,1000057,976.6181640625
+dict (Ground Truth),3706,373352,364.6015625
+"Count-Min Sketch (w=2048, d=4)",3706,33088,32.3125

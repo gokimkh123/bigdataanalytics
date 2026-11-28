@@ -1,0 +1,2 @@
+width,depth,Min error,MAE,Max error,Mean relative error,Top100 relative error,Exact ratio,Error bound,Within bound,Top10 match,Memory (bytes)
+2048,4,0,56.0569347004857,1485,4.076544930531576,0.03801847841026477,0.5107933081489476,1327.56345183652,0.9997301672962763,9,33088
